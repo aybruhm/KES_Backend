@@ -1,6 +1,6 @@
 asgiref==3.4.1
 autopep8==1.5.7
-Django==3.2.6
+Django==4.2.30
 django-ckeditor==6.1.0
 django-js-asset==1.2.2
 Pillow==8.3.1
